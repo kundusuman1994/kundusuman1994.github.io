@@ -118,55 +118,6 @@
   ol.course-list li{padding:3px 0;line-height:1.5}
   .course-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;align-items:center;font-size:13.5px}
   .soon{font-size:13px;color:var(--faint);font-style:italic}
-  /* ---------- Personal: collapsible sections ---------- */
-  .acc{border-top:1px solid var(--rule);margin-top:24px}
-  .acc-item{border-bottom:1px solid var(--rule)}
-  .acc-head{all:unset;cursor:pointer;box-sizing:border-box;width:100%;
-    display:flex;align-items:baseline;gap:12px;padding:18px 2px}
-  .acc-head:hover .acc-t{color:var(--accent)}
-  .acc-t{font-family:"Newsreader",serif;font-size:19px;font-weight:500;letter-spacing:-.01em;
-    flex:1 1 auto;transition:color .15s ease}
-  .acc-n{font-size:13px;color:var(--faint);flex:0 0 auto}
-  .acc-i{font-size:12px;color:var(--faint);flex:0 0 auto;transition:transform .2s ease;transform-origin:50% 55%}
-  .acc-item.open .acc-i{transform:rotate(90deg)}
-  .acc-item.open .acc-t{font-weight:500}
-  .acc-body{display:none;padding:2px 0 30px}
-  .acc-item.open .acc-body{display:block;animation:fade .25s ease both}
-  .acc-lead{font-size:14.5px;color:var(--muted);margin:0 0 20px;line-height:1.6}
-
-  /* books */
-  .booklist{list-style:none;margin:0;padding:0}
-  .booklist li{display:flex;gap:14px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--rule)}
-  .booklist li:first-child{border-top:0;padding-top:0}
-  .booklist .bt{flex:1 1 auto;font-size:14.5px;line-height:1.45}
-  .booklist .bt b{font-weight:500}
-  .booklist .ba{display:block;color:var(--muted);font-size:13.5px}
-  .booklist .bs{flex:0 0 auto;margin-top:3px;font-size:10.5px;letter-spacing:.06em;
-    text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--tag-bg);
-    padding:2px 8px;border-radius:3px;white-space:nowrap}
-  .booklist .bs.out{color:var(--faint)}
-
-  /* films */
-  .posters{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 18px}
-  .posters figure{margin:0}
-  .posters .frame{aspect-ratio:2/3;background:var(--tag-bg);border:1px solid var(--rule);
-    border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center;
-    color:var(--faint);font-size:11.5px;text-align:center;padding:8px}
-  .posters .frame img{width:100%;height:100%;object-fit:cover;display:block}
-  .posters .ft{font-size:14px;font-weight:500;margin-top:10px;line-height:1.35}
-  .posters .fy{font-size:12.5px;color:var(--faint);margin-top:1px}
-  .posters .fx{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
-
-  /* photographs */
-  .photos{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 18px}
-  .photos figure{margin:0}
-  .photos .frame{aspect-ratio:3/2;background:var(--tag-bg);border:1px solid var(--rule);
-    border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center;
-    color:var(--faint);font-size:11.5px}
-  .photos .frame img{width:100%;height:100%;object-fit:cover;display:block}
-  .photos figcaption{font-size:13.5px;color:#3a3a37;margin-top:9px;line-height:1.5}
-  .photos figcaption .w{display:block;color:var(--faint);font-size:12.5px;margin-top:2px}
-
   .contact-grid{display:grid;gap:16px;margin-top:10px}
   .field label{display:block;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:6px}
   .field input,.field textarea{width:100%;font-family:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--rule-strong);border-radius:8px;padding:11px 13px;transition:border-color .15s ease}
@@ -187,9 +138,6 @@
     .home-card{max-width:340px}
     .home-card .portrait{max-width:220px}
     .gallery{grid-template-columns:1fr}
-    .posters{grid-template-columns:repeat(2,1fr);gap:20px 14px}
-    .photos{grid-template-columns:1fr}
-    .acc-t{font-size:17.5px}
     .row{flex-direction:column;gap:2px}
     .row .when{flex-basis:auto}
   }
@@ -205,7 +153,7 @@
     <button data-s="teaching">Teaching &amp; Admin</button>
     <button data-s="cv">CV</button>
     <button data-s="writing">Writing</button>
-    <button data-s="personal">Personal</button>
+    <button data-s="join">Openings</button>
     <button data-s="contact">Contact</button>
   </div>
 </nav>
@@ -228,6 +176,8 @@
             </p>
             <div class="links">
               <a href="https://inspirehep.net/authors/1780620" target="_blank" rel="noopener">INSPIRE-HEP ↗</a>
+              <a href="https://physics.iitpkd.ac.in" target="_blank" rel="noopener">Department of Physics ↗</a>
+              <a href="mailto:suman@iitpkd.ac.in">suman@iitpkd.ac.in</a>
               <a href="mailto:kundusuman1994@gmail.com">kundusuman1994@gmail.com</a>
             </div>
           </div>
@@ -235,8 +185,16 @@
             <p class="lead">I work on the analytic structure of quantum field theory and gravity — scattering amplitudes and their Regge growth, holography and AdS black holes, and the string theory dual of two-dimensional Yang–Mills.</p>
             <p>My research asks what consistency — causality, unitarity, and bounds on chaos — demands of a theory of gravity and its holographic description. Recent work includes an explicit worldsheet string dual for 2D Yang–Mills (with Ofer Aharony and Tal Sheaffer), the “Grey Galaxies” endpoint of the Kerr–AdS superradiant instability, and the flat-space limit of the S-matrix and its boundary correlators.</p>
             <p>Before joining IIT Palakkad I was a postdoctoral fellow at SISSA, Trieste, and a Koshland Fellow at the Weizmann Institute. I completed my PhD at TIFR Mumbai under Shiraz Minwalla.</p>
+            <p class="note"><b style="color:var(--ink);font-weight:500">I am building a research group.</b> I am looking for motivated PhD students to join me at IIT Palakkad. Postdoctoral positions will open soon — if you are interested, please get in touch early. <a href="#join">More on openings →</a></p>
           </div>
         </div>
+
+        <h3>News</h3>
+        <div class="row"><div class="when">Jul 2026</div><div class="what"><div class="h">“A string theory for two-dimensional Yang–Mills theory, Part II” published in JHEP</div><div class="s">with O. Aharony and T. Sheaffer · <a href="https://doi.org/10.1007/JHEP07(2026)066" target="_blank" rel="noopener">DOI ↗</a></div></div></div>
+        <div class="row"><div class="when">Jun 2026</div><div class="what"><div class="h">Public lecture series “Physics Beyond the Classroom” begins</div><div class="s">Six online lectures for the Presidency University Physics Society · <a href="#teaching">details</a></div></div></div>
+        <div class="row"><div class="when">2026</div><div class="what"><div class="h">Joined the Department of Physics, IIT Palakkad, as Assistant Professor</div><div class="s">Openings for PhD students and postdocs · <a href="#join">see here</a></div></div></div>
+        <div class="row"><div class="when">Feb 2026</div><div class="what"><div class="h">“The S-matrix and boundary correlators in flat space” published in JHEP</div><div class="s"><a href="https://doi.org/10.1007/JHEP02(2026)151" target="_blank" rel="noopener">DOI ↗</a></div></div></div>
+        <div class="row"><div class="when">2025</div><div class="what"><div class="h">“Monodromies of CFT correlators on the Lorentzian cylinder” published in SciPost Physics</div><div class="s"><a href="https://doi.org/10.21468/SciPostPhys.19.6.162" target="_blank" rel="noopener">DOI ↗</a></div></div></div>
       </div>
     </section>
 
@@ -265,35 +223,31 @@
     <!-- PUBLICATIONS & TALKS -->
     <section class="section" id="publications">
       <div class="inner">
-        <p class="eyebrow">Selected work</p>
+        <p class="eyebrow">Research output</p>
         <h2 class="title">Publications &amp; talks</h2>
-        <p style="color:var(--muted);font-size:14.5px">Author order follows the HEP convention (alphabetical by surname). Full list on <a href="https://inspirehep.net/authors/1780620" target="_blank" rel="noopener">INSPIRE-HEP</a>.</p>
+        <p style="color:var(--muted);font-size:14.5px">Complete list of publications, newest first. Author order follows the HEP convention (alphabetical by surname). Citations and BibTeX are on <a href="https://inspirehep.net/authors/1780620" target="_blank" rel="noopener">INSPIRE-HEP ↗</a>.</p>
 
-        <p class="subhead">In review / submitted</p>
+        <p class="subhead">Journal articles</p>
         <ol class="pubs">
           <li>
             <div class="pub-title">A string theory for two-dimensional Yang–Mills theory, Part II</div>
             <div class="pub-auth">O. Aharony, <span class="me">S. Kundu</span>, T. Sheaffer</div>
-            <div class="pub-meta"><span class="tag">Submitted</span><a class="lnk" href="https://arxiv.org/abs/2510.22303" target="_blank" rel="noopener">arXiv:2510.22303</a></div>
+            <div class="pub-meta"><span class="venue">JHEP</span> 07 (2026) 066 <a class="lnk" href="https://doi.org/10.1007/JHEP07(2026)066" target="_blank" rel="noopener">DOI ↗</a><a class="lnk" href="https://arxiv.org/abs/2510.22303" target="_blank" rel="noopener">arXiv:2510.22303</a></div>
           </li>
-        </ol>
-
-        <p class="subhead">Published</p>
-        <ol class="pubs">
           <li>
             <div class="pub-title">The S-matrix and boundary correlators in flat space</div>
             <div class="pub-auth">D. Jain, <span class="me">S. Kundu</span>, S. Minwalla, O. Parrikar, S. G. Prabhu, P. Shrivastava</div>
             <div class="pub-meta"><span class="venue">JHEP</span> 02 (2026) 151 <a class="lnk" href="https://doi.org/10.1007/JHEP02(2026)151" target="_blank" rel="noopener">DOI ↗</a><a class="lnk" href="https://arxiv.org/abs/2311.03443" target="_blank" rel="noopener">arXiv:2311.03443</a></div>
           </li>
           <li>
-            <div class="pub-title">A string theory for two-dimensional Yang–Mills theory, Part I</div>
-            <div class="pub-auth">O. Aharony, <span class="me">S. Kundu</span>, T. Sheaffer</div>
-            <div class="pub-meta"><span class="venue">JHEP</span> 07 (2024) 063 <a class="lnk" href="https://doi.org/10.1007/JHEP07(2024)063" target="_blank" rel="noopener">DOI ↗</a><a class="lnk" href="https://arxiv.org/abs/2312.12266" target="_blank" rel="noopener">arXiv:2312.12266</a></div>
-          </li>
-          <li>
             <div class="pub-title">Monodromies of CFT correlators on the Lorentzian cylinder</div>
             <div class="pub-auth"><span class="me">S. Kundu</span>, S. Minwalla, A. Navhal</div>
             <div class="pub-meta"><span class="venue">SciPost Phys.</span> 19 (2025) 162 <a class="lnk" href="https://doi.org/10.21468/SciPostPhys.19.6.162" target="_blank" rel="noopener">DOI ↗</a><a class="lnk" href="https://arxiv.org/abs/2505.01507" target="_blank" rel="noopener">arXiv:2505.01507</a></div>
+          </li>
+          <li>
+            <div class="pub-title">A string theory for two-dimensional Yang–Mills theory, Part I</div>
+            <div class="pub-auth">O. Aharony, <span class="me">S. Kundu</span>, T. Sheaffer</div>
+            <div class="pub-meta"><span class="venue">JHEP</span> 07 (2024) 063 <a class="lnk" href="https://doi.org/10.1007/JHEP07(2024)063" target="_blank" rel="noopener">DOI ↗</a><a class="lnk" href="https://arxiv.org/abs/2312.12266" target="_blank" rel="noopener">arXiv:2312.12266</a></div>
           </li>
           <li>
             <div class="pub-title">Regge constraints on local four-point scattering amplitudes of massive particles with spin</div>
@@ -376,7 +330,7 @@
             <li>A current puzzle — quantising gravity, the black-hole information paradox, string theory, holography.</li>
           </ol>
           <div class="course-links">
-            <a href="Course_Structure.pdf" target="_blank" rel="noopener">Syllabus (PDF) ↗</a>
+            <a href="Course%20Structure.pdf" target="_blank" rel="noopener">Syllabus (PDF) ↗</a>
             <a href="Poster.pdf" target="_blank" rel="noopener">Poster (PDF) ↗</a>
             <a href="https://www.youtube.com/playlist?list=PL_rRzpvo2vHjCY0XLWQMDEcaBLoNPesYd" target="_blank" rel="noopener">Watch on YouTube ↗</a>
             <span class="soon">Lecture notes — to be posted here</span>
@@ -453,116 +407,27 @@
       </div>
     </section>
 
-    <!-- PERSONAL -->
-        <section class="section" id="personal">
-          <div class="inner">
-            <p class="eyebrow">Personal</p>
-            <!--<h2 class="title">Beyond physics</h2> -->
+    <!-- OPENINGS -->
+    <section class="section" id="join">
+      <div class="inner">
+        <p class="eyebrow">Openings</p>
+        <h2 class="title">Join the group</h2>
+        <p class="lead">I am starting a research group in theoretical high energy physics at IIT Palakkad and am looking for curious, motivated people to work with.</p>
+        <p>Projects will be in the areas described under <a href="#research">Research</a> — scattering amplitudes and the Regge limit, holography and AdS black holes, and gauge–string duality — and will typically mix analytic calculation with some symbolic or numerical computation.</p>
 
-            <div class="acc">
+        <h3>PhD students</h3>
+        <p>I am actively looking for PhD students. You will need a master’s degree in physics (MSc/MS or equivalent) and a qualification from one of the national-level examinations accepted by IIT Palakkad; admission then goes through the institute’s usual written test and interview. Details of the cycle are on the IIT Palakkad research admissions portal. If you are thinking of applying, please write to me beforehand with your CV and a few lines about what draws you to the subject — I am happy to talk about possible projects.</p>
 
-              <!-- ============ 1. BOOKS ============ -->
-              <div class="acc-item">
-                <button class="acc-head" aria-expanded="false"><span class="acc-t">Bookshelf</span><span class="acc-n">borrow anything</span><span class="acc-i">›</span></button>
-                <div class="acc-body">
-                  <p class="acc-lead">Physical copies on my shelf in Palakkad. If you want to borrow one, just <a href="mailto:kundusuman1994@gmail.com?subject=Borrowing%20a%20book">write to me</a>. This list grows slowly.</p>
+        <h3>Postdoctoral researchers</h3>
+        <p>Postdoctoral positions will be available soon. If you are interested in working with me, please contact me early with your CV, a short research statement and the names of your referees. I am also glad to host strong candidates applying for independent fellowships, for example:</p>
+        <div class="row"><div class="when">National</div><div class="what"><div class="h">ANRF National Post-Doctoral Fellowship (N-PDF)</div><div class="s">Anusandhan National Research Foundation, Government of India</div></div></div>
 
-                  <ul class="booklist">
-                    <!-- TEMPLATE — copy one <li> block per book.
-                         Change the tag to  <span class="bs out">lent out</span>  when a book is away. -->
-                    <li>
-                      <span class="bt"><b>Gravitation</b><span class="ba">Misner, Thorne &amp; Wheeler</span></span>
-                      <span class="bs">available</span>
-                    </li>
-                    <li>
-                      <span class="bt"><b>String Theory, Vol. I &amp; II</b><span class="ba">Joseph Polchinski</span></span>
-                      <span class="bs">available</span>
-                    </li>
-                    <li>
-                      <span class="bt"><b>The Quantum Theory of Fields, Vol. I</b><span class="ba">Steven Weinberg</span></span>
-                      <span class="bs out">lent out</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
+        <h3>Student projects</h3>
+        <p>MSc and BTech students at IIT Palakkad — as well as students elsewhere interested in a summer project — are welcome to get in touch about short research or reading projects.</p>
 
-              <!-- ============ 2. FILMS ============ -->
-              <div class="acc-item">
-                <button class="acc-head" aria-expanded="false"><span class="acc-t">Films</span><span class="acc-n">a running list</span><span class="acc-i">›</span></button>
-                <div class="acc-body">
-                  <p class="acc-lead">Films I keep going back to, with a line on why.</p>
-
-                  <div class="posters">
-                    <!-- TEMPLATE — copy one <figure> per film.
-                         Put the poster image next to index.html and replace the placeholder
-                         <div class="frame">…</div> with:
-                         <div class="frame"><img src="poster-name.jpg" alt="Poster"></div>
-                         Posters look best at roughly 2:3 (e.g. 400×600 px). -->
-                    <figure>
-                      <div class="frame">poster1.jpg</div>
-                      <div class="ft">Film title</div>
-                      <div class="fy">Director · Year</div>
-                      <div class="fx">One or two sentences on what stayed with you.</div>
-                    </figure>
-                    <figure>
-                      <div class="frame">poster2.jpg</div>
-                      <div class="ft">Film title</div>
-                      <div class="fy">Director · Year</div>
-                      <div class="fx">One or two sentences on what stayed with you.</div>
-                    </figure>
-                    <figure>
-                      <div class="frame">poster3.jpg</div>
-                      <div class="ft">Film title</div>
-                      <div class="fy">Director · Year</div>
-                      <div class="fx">One or two sentences on what stayed with you.</div>
-                    </figure>
-                  </div>
-                </div>
-              </div>
-
-              <!-- ============ 3. PHOTOGRAPHY ============ -->
-              <div class="acc-item">
-                <button class="acc-head" aria-expanded="false"><span class="acc-t">Photography</span><span class="acc-n">when &amp; where</span><span class="acc-i">›</span></button>
-                <div class="acc-body">
-                  <p class="acc-lead">Mostly light and streets, taken while walking.</p>
-
-                  <div class="photos">
-                    <!-- TEMPLATE — copy one <figure> per photograph.
-                         Replace <div class="frame">…</div> with:
-                         <div class="frame"><img src="photo-name.jpg" alt="Short description"></div> -->
-                    <figure>
-                      <div class="frame">photo1.jpg</div>
-                      <figcaption>A few words about the picture.<span class="w">Trieste, Italy · March 2024</span></figcaption>
-                    </figure>
-                    <figure>
-                      <div class="frame">photo2.jpg</div>
-                      <figcaption>A few words about the picture.<span class="w">Rehovot, Israel · August 2025</span></figcaption>
-                    </figure>
-                  </div>
-                </div>
-              </div>
-
-              <!-- ============ 4. ARTWORK ============ -->
-              <div class="acc-item">
-                <button class="acc-head" aria-expanded="false"><span class="acc-t">Artwork</span><span class="acc-n">paintings &amp; animations</span><span class="acc-i">›</span></button>
-                <div class="acc-body">
-                  <figure style="margin:0">
-                    <img src="cityscape.gif" alt="Night cityscape — animated painting" style="width:100%;border-radius:12px;border:1px solid var(--rule);display:block">
-                    <figcaption style="font-size:13px;color:var(--muted);margin-top:8px">Untitled — animation</figcaption>
-                  </figure>
-
-                  <!-- TEMPLATE — to add more works, copy this block below the figure above:
-                  <figure style="margin:26px 0 0">
-                    <img src="artwork-name.jpg" alt="Description" style="width:100%;border-radius:12px;border:1px solid var(--rule);display:block">
-                    <figcaption style="font-size:13px;color:var(--muted);margin-top:8px">Title — medium, year</figcaption>
-                  </figure>
-                  -->
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </section>
+        <p class="note" style="margin-top:28px">To get in touch, email <a href="mailto:suman@iitpkd.ac.in?subject=Joining%20the%20group">suman@iitpkd.ac.in</a> with your CV and a brief note about your interests.</p>
+      </div>
+    </section>
 
     <!-- CONTACT -->
     <section class="section" id="contact">
@@ -599,6 +464,7 @@
           <div><span class="k">Institute</span><a href="mailto:suman@iitpkd.ac.in">suman@iitpkd.ac.in</a></div>
           <div><span class="k">INSPIRE</span><a href="https://inspirehep.net/authors/1780620" target="_blank" rel="noopener">authors/1780620</a></div>
           <div><span class="k">Address</span>Department of Physics, IIT Palakkad, Nila Campus, Kanjikode, Palakkad 678623, Kerala, India</div>
+          <div><span class="k">Map</span><a href="https://www.google.com/maps/search/?api=1&amp;query=IIT+Palakkad+Nila+Campus+Kanjikode" target="_blank" rel="noopener">View on Google Maps ↗</a></div>
         </div>
       </div>
     </section>
@@ -625,25 +491,6 @@
   window.addEventListener('hashchange', function(){
     var id = (location.hash || '#home').slice(1);
     if(document.getElementById(id)) show(id);
-  });
-
-  /* Personal section: only one panel open at a time */
-  var accItems = document.querySelectorAll('.acc-item');
-  accItems.forEach(function(item){
-    var head = item.querySelector('.acc-head');
-    if(!head) return;
-    head.addEventListener('click', function(){
-      var wasOpen = item.classList.contains('open');
-      accItems.forEach(function(other){
-        other.classList.remove('open');
-        var h = other.querySelector('.acc-head');
-        if(h) h.setAttribute('aria-expanded','false');
-      });
-      if(!wasOpen){
-        item.classList.add('open');
-        head.setAttribute('aria-expanded','true');
-      }
-    });
   });
 
   var send = document.getElementById('sendBtn');
